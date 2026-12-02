@@ -1,4 +1,4 @@
-{% set version = "2026.11.6" %}
+{% set version = "2026.12.2" %}
 
 package:
   name: conda-smithy
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://github.com/conda-forge/conda-smithy/releases/download/v{{ version }}/conda_smithy-{{ version }}.tar.gz
-  sha256: 5eeeb334167a43d965e00717c4c71e9e0242fbcffa19228960ad4f55ec9e2cc1
+  sha256: e9125a20c1d4a34ebaac6b6dab16984491cd91814073859638c9e66e899864e8
 
 build:
   number: 0
@@ -36,7 +36,7 @@ requirements:
     - conda-build >=26.3.0
     - conda-forge-pinning
     - conda-package-handling >=1.9.0
-    - exceptiongroup    
+    - exceptiongroup
     - gitpython
     - git                             # [unix]
     # TODO: Both `git` & `m2-git` on Windows have problems.
@@ -50,15 +50,15 @@ requirements:
     # py-rattler's API subject to change, pin to minor
     - py-rattler >=0.22.0,<0.29.0a0
     - pycryptodome
-    - pygit2    
+    - pygit2
     - pygithub >=2,<3
     - rattler-build-conda-compat >=1.4.15,<2.0.0a0
-    - referencing    
+    - referencing
     - requests
-    - ruamel.yaml >=0.16    
+    - ruamel.yaml >=0.16
     - scrypt
-    - setuptools    
-    - spdx-license-list-data    
+    - setuptools
+    - spdx-license-list-data
     - tomli >=1.0.0  # for python <3.11, can remove in the future
     - toolz
     - vsts-python-api
