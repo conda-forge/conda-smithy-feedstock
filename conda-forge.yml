@@ -11,5 +11,5 @@ noarch_platforms:
 - linux_64
 - win_64
 provider:
-  linux_64: azure
-  win_64: azure
+  linux_64: default
+  win_64: default
