@@ -13,6 +13,3 @@ noarch_platforms:
 provider:
   linux_64: azure
   win_64: azure
-workflow_settings:
-  store_build_artifacts:
-    - value: true
