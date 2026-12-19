@@ -48,7 +48,7 @@ requirements:
     - license-expression
     - libarchive
     # py-rattler's API subject to change, pin to minor
-    - py-rattler >=0.22.0,<0.29.0a0
+    - py-rattler >=0.22.0,<0.31.0a0
     - pycryptodome
     - pygit2
     - pygithub >=2,<3
@@ -66,7 +66,7 @@ requirements:
     # For more details about `shellcheck`, please see this issue.
     # xref: https://github.com/conda-forge/conda-smithy-feedstock/issues/248
     - conda-recipe-manager >=0.9
-    - conda-forge-feedstock-ops >=0.20.2
+    - conda-forge-feedstock-ops >=0.22.1
     - pixi >=0.59.0
     - shellcheck
 
