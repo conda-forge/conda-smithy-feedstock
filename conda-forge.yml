@@ -6,7 +6,7 @@ github:
   tooling_branch_name: main
 linter:
   skip:
-    - hint_python_min
+    - PythonMinPin
 noarch_platforms:
 - linux_64
 - win_64
