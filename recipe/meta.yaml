@@ -1,4 +1,4 @@
-{% set version = "2026.12.19" %}
+{% set version = "2026.12.20" %}
 
 package:
   name: conda-smithy
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://github.com/conda-forge/conda-smithy/releases/download/v{{ version }}/conda_smithy-{{ version }}.tar.gz
-  sha256: 8a4fc93cd3c59c95e5ecc8396816ac64462d5c0aea66f6cab9a2defd2dd33353
+  sha256: d67c4fd09cb6e5704ad174ade0372a4f40ede3ffc1fc5e8bb7974e0519cf58bf
 
 build:
   number: 0
